@@ -1,0 +1,6 @@
+(footprint "polar_C2" (layer "F.Cu")  (uuid bead81f2-ca80-4070-bcdd-6161e7d0573e) (attr through_hole)
+(property "Reference" "C2" (at 0 -1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(property "Value" "470uF / 16V" (at 0 1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(pad "1" smd circle (at 0 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(pad "2" smd circle (at 5.08 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+)

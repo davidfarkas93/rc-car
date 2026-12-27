@@ -1,0 +1,6 @@
+(footprint "cap_C4" (layer "F.Cu")  (uuid dc3c3f40-7787-4c32-889a-7463fd69193c) (attr through_hole)
+(property "Reference" "C4" (at 0 -1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(property "Value" "100nF / VIN decoupling" (at 0 1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(pad "1" smd circle (at 0 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(pad "2" smd circle (at 2.54 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+)

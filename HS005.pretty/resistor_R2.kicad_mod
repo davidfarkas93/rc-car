@@ -1,0 +1,6 @@
+(footprint "resistor_R2" (layer "F.Cu")  (uuid 93a3d67a-65b1-4436-a6eb-263264dc780c) (attr through_hole)
+(property "Reference" "R2" (at 0 -1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(property "Value" "10k" (at 0 1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(pad "1" smd circle (at 0 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(pad "2" smd circle (at 0 12.7) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+)

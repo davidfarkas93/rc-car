@@ -1,0 +1,6 @@
+(footprint "connector_J1" (layer "F.Cu")  (uuid db5e61f4-e3d0-4c57-a485-28a78783e0d0) (attr through_hole)
+(property "Reference" "J1" (at 0 -1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(property "Value" "5V IN TO VIN: 1=GND 2=+5V" (at 0 1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(pad "1" smd circle (at 0 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(pad "2" smd circle (at 0 2.54) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+)

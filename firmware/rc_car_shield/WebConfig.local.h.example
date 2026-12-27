@@ -1,0 +1,7 @@
+#pragma once
+// Fill in only the ignored WebConfig.local.h on your own machine.
+namespace WebConfig {
+constexpr const char* kSsid = "";
+constexpr const char* kWifiPassword = "";
+constexpr const char* kWebPassword = "";
+}

@@ -1,0 +1,7 @@
+(footprint "wire_W01" (layer "F.Cu")  (uuid c10f14e9-68a2-4838-b488-6d524012a175) (attr through_hole)
+(property "Reference" "W01" (at 0 -1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(property "Value" "Insulated jumper" (at 0 1.8) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1))))
+(pad "1" smd circle (at 0 0) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(pad "2" smd circle (at 0 10.16) (size 1.7 1.7)  (layers "F.Cu" "F.Mask") )
+(fp_line (start 0 0) (end 0 10.16) (stroke (width .45) (type default)) (layer "Dwgs.User"))
+)
